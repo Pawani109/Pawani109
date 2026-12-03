@@ -1,3 +1,10 @@
+<!-- ❄️ Falling Snow Animation -->
+<div align="center">
+  <img src="./assets/snow.gif" width="100%" alt="Falling Snow Animation" />
+</div>
+
+<br/>
+
 <div align="center">
 
 # 👋 Hey, I'm Pawani Maheshika!
