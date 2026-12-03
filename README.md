@@ -1,37 +1,105 @@
-<h2 align="center">👋 Hey Everyone, I'm Pawani</h2>
+<div align="center">
 
-<h3 align="center">💻 Welcome to My GitHub Universe!</h3>
+# 👋 Hey, I'm Pawani Maheshika!
 
-- 🧑‍💻 Building apps that help people every day
-- 📚 Focused on learning and improving
-- 🛠️ Enjoy working on a variety of projects
-- 🤝 Open to collaboration
+### 💻 Software Developer | Tech Enthusiast | Lifelong Learner
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pawani109&color=brightgreen&label=visitors" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Universe!;Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95" />
+
+<br/>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Pawani109&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" />
 </p>
 
-<p align="center">
-  <a href="mailto:cit-24-02-0019@sltc.ac.lk"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/[YOUR_LINKEDIN](https://www.linkedin.com/in/pawani-maheshika-a9628937a?utm_source=share_via&utm_content=profile&utm_medium=member_ios)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/YOUR_INSTA"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
-</p>
+</div>
 
-## 📊 Stats
+---
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Pawani109&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pawani109&layout=donut&theme=tokyonight&hide_border=true" />
-</p>
+## ✨ About Me
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pawani109&theme=tokyonight" />
-</p>
+- 🎓 Undergraduate passionate about technology and software development.
+- 💻 Building applications that solve real-world problems.
+- 🌱 Continuously learning, exploring, and improving my skills.
+- 🛠️ Interested in software development, AI, and innovative technologies.
+- 🤝 Always open to collaboration, new ideas, and exciting projects.
+- 🎯 Turning creative ideas into meaningful digital experiences.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Pawani109&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+---
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pawani109&theme=react-dark&hide_border=true" />
-</p>
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css" />
+
+### Frameworks & Development
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,vite" />
+
+### Databases & Tools
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,git,github,vscode,figma" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Pawani109&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pawani109&layout=donut&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pawani109&theme=tokyonight" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Pawani109&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pawani109&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect!
+
+<div align="center">
+
+<a href="mailto:cit-24-02-0019@sltc.ac.lk">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/pawani-maheshika-a9628937a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://instagram.com/YOUR_INSTA">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💜 Thanks for visiting my GitHub!
+
+*Keep learning. Keep building. Keep growing.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" />
+
+</div>
