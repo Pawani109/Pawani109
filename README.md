@@ -82,22 +82,6 @@ alt="Pawani's GitHub Contribution Graph" />
 
 ---
 
-## 🌐 Let's Connect!
-
-<div align="center">
-
-<a href="mailto:cit-24-02-0019@sltc.ac.lk">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/pawani-maheshika-a9628937a/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://instagram.com/YOUR_INSTA">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<br/><br/>
-
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -117,6 +101,24 @@ alt="Pawani's GitHub Contribution Graph" />
     />
   </picture>
 </div>
+
+---
+
+## 🌐 Let's Connect!
+
+<div align="center">
+
+<a href="mailto:cit-24-02-0019@sltc.ac.lk">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/pawani-maheshika-a9628937a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://instagram.com/YOUR_INSTA">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<br/><br/>
 
 ### 💜 Thanks for visiting my GitHub!
 
