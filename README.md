@@ -44,6 +44,7 @@
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -54,6 +55,12 @@
 
 <br/><br/>
 
+<!-- GitHub Streak Statistics -->
+<img width="95%" src="https://streak-stats.demolab.com?user=Pawani109&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="Pawani's GitHub Streak Stats" />
+
+<br/><br/>
+
+<!-- Profile Summary -->
 <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pawani109&theme=tokyonight" />
 
 </div>
