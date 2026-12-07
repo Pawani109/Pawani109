@@ -67,13 +67,52 @@
 
 ---
 
+
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-✨ Keep contributing, keep achieving! ✨
+### 🦈 Pull Shark
+**Successfully opened pull requests that have been merged!**
+
+<sub>Unlocked on November 13</sub>
+
+[🔗 pull-shark-practice #2](https://github.com/Pawani109/pull-shark-practice/pull/2)
+
+*2nd pull request merged*
+
+<br/>
+
+---
+
+### 🤝 Pair Extraordinaire
+**Coauthored commits on merged pull requests!**
+
+<sub>Unlocked on July 27</sub>
+
+[🔗 skills-review-pull-requests #2](https://github.com/Pawani109/skills-review-pull-requests/pull/2)
+
+*Coauthored with [@copilot-pull-request-reviewer](https://github.com/apps/copilot-pull-request-reviewer)*
+
+<br/>
+
+---
+
+### YOLO
+**You want it? You merge it.**
+
+<sub>100% unlocked · Unlocked on July 24</sub>
+
+[🔗 skills-communicate-using-markdown #2](https://github.com/Pawani109/skills-communicate-using-markdown/pull/2)
+
+*Merged without a review*
+
+<br/>
+
+✨ **Keep contributing, keep achieving!** ✨
 
 </div>
+
 
 ---
 
